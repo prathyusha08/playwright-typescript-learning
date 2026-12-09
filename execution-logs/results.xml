@@ -1,0 +1,92 @@
+<testsuites id="" name="" tests="8" failures="0" skipped="0" errors="0" time="7.6492260000000005">
+<testsuite name="SauceDemo/login.spec.ts" timestamp="2026-12-09T17:06:26.367Z" hostname="chromium" tests="8" failures="0" skipped="0" time="6.137" errors="0">
+<testcase name="SauceDemo Login Tests › TC_01 - Valid Login" classname="SauceDemo/login.spec.ts" time="1.419">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo-Login-Tests-TC-01---Valid-Login-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo-Login-Tests-TC-01---Valid-Login-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo-Login-Tests-TC-01---Valid-Login-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo Login Tests › TC_02 - Invalid Username" classname="SauceDemo/login.spec.ts" time="0.735">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--c5773-ts-TC-02---Invalid-Username-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--c5773-ts-TC-02---Invalid-Username-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--c5773-ts-TC-02---Invalid-Username-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo Login Tests › TC_03 - Invalid Password" classname="SauceDemo/login.spec.ts" time="0.69">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--ffab5-ts-TC-03---Invalid-Password-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--ffab5-ts-TC-03---Invalid-Password-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--ffab5-ts-TC-03---Invalid-Password-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo Login Tests › TC_04 - Empty Username" classname="SauceDemo/login.spec.ts" time="0.722">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo-Login-Tests-TC-04---Empty-Username-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo-Login-Tests-TC-04---Empty-Username-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo-Login-Tests-TC-04---Empty-Username-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo Login Tests › TC_05 - Empty Password" classname="SauceDemo/login.spec.ts" time="0.625">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo-Login-Tests-TC-05---Empty-Password-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo-Login-Tests-TC-05---Empty-Password-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo-Login-Tests-TC-05---Empty-Password-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo Login Tests › TC_06 - Both Fields Empty" classname="SauceDemo/login.spec.ts" time="0.728">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--d8f2a-s-TC-06---Both-Fields-Empty-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--d8f2a-s-TC-06---Both-Fields-Empty-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--d8f2a-s-TC-06---Both-Fields-Empty-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo Login Tests › TC_07 - Locked Out User" classname="SauceDemo/login.spec.ts" time="0.683">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--285ab-sts-TC-07---Locked-Out-User-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--285ab-sts-TC-07---Locked-Out-User-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--285ab-sts-TC-07---Locked-Out-User-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo Login Tests › TC_08 - Password Masking" classname="SauceDemo/login.spec.ts" time="0.535">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--b8fd8-ts-TC-08---Password-Masking-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--b8fd8-ts-TC-08---Password-Masking-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-login-SauceDemo--b8fd8-ts-TC-08---Password-Masking-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

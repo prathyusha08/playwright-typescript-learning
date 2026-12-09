@@ -1,0 +1,30 @@
+{
+  "name": "playwright-typescript-learning",
+  "version": "1.0.0",
+  "description": "AI-Enhanced Playwright Automation Framework",
+  "main": "index.js",
+  "scripts": {
+    "test:login": "playwright test tests/SauceDemo/login.spec.ts --project=chromium",
+    "test:products": "playwright test tests/SauceDemo/products.spec.ts --project=chromium",
+    "test:cart": "playwright test tests/SauceDemo/cart.spec.ts --project=chromium",
+    "test:regression": "playwright test tests/SauceDemo --project=chromium",
+    "test:all": "playwright test",
+    "test:report": "playwright show-report --host 0.0.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prathyusha08/playwright-typescript-learning.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/prathyusha08/playwright-typescript-learning/issues"
+  },
+  "homepage": "https://github.com/prathyusha08/playwright-typescript-learning#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
