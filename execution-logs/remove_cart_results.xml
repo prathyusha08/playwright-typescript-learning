@@ -1,0 +1,37 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="0" time="4.819077">
+<testsuite name="SauceDemo/removeFromCart.spec.ts" timestamp="2026-12-10T11:18:50.849Z" hostname="chromium" tests="3" failures="0" skipped="0" time="3.478" errors="0">
+<testcase name="SauceDemo - Remove from Cart › TC01 - Remove product from inventory" classname="SauceDemo/removeFromCart.spec.ts" time="1.181">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-removeFromCart-S-a915d-move-product-from-inventory-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-removeFromCart-S-a915d-move-product-from-inventory-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-removeFromCart-S-a915d-move-product-from-inventory-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo - Remove from Cart › TC02 - Remove one product from multiple items" classname="SauceDemo/removeFromCart.spec.ts" time="1.117">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-removeFromCart-S-4d6a9-product-from-multiple-items-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-removeFromCart-S-4d6a9-product-from-multiple-items-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-removeFromCart-S-4d6a9-product-from-multiple-items-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo - Remove from Cart › TC03 - Remove all products from cart" classname="SauceDemo/removeFromCart.spec.ts" time="1.18">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-removeFromCart-S-dd943-move-all-products-from-cart-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-removeFromCart-S-dd943-move-all-products-from-cart-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-removeFromCart-S-dd943-move-all-products-from-cart-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

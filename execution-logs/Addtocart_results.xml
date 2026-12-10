@@ -1,0 +1,70 @@
+<testsuites id="" name="" tests="6" failures="0" skipped="0" errors="0" time="8.420373999999999">
+<testsuite name="SauceDemo/addToCart.spec.ts" timestamp="2026-12-10T10:44:02.875Z" hostname="chromium" tests="6" failures="0" skipped="0" time="6.959" errors="0">
+<testcase name="SauceDemo - Add to Cart › TC01 - Add single product to cart" classname="SauceDemo/addToCart.spec.ts" time="1.16">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-7f0b3--Add-single-product-to-cart-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-7f0b3--Add-single-product-to-cart-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-7f0b3--Add-single-product-to-cart-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo - Add to Cart › TC02 - Add multiple products to cart" classname="SauceDemo/addToCart.spec.ts" time="1.055">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-5bf60-d-multiple-products-to-cart-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-5bf60-d-multiple-products-to-cart-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-5bf60-d-multiple-products-to-cart-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo - Add to Cart › TC03 - Verify product details in cart" classname="SauceDemo/addToCart.spec.ts" time="1.246">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-6e7ad-ify-product-details-in-cart-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-6e7ad-ify-product-details-in-cart-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-6e7ad-ify-product-details-in-cart-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo - Add to Cart › TC04 - Add product from details page" classname="SauceDemo/addToCart.spec.ts" time="1.344">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-ea8d0-d-product-from-details-page-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-ea8d0-d-product-from-details-page-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-ea8d0-d-product-from-details-page-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo - Add to Cart › TC05 - Verify duplicate product cannot be added" classname="SauceDemo/addToCart.spec.ts" time="1.001">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-efb0f-ate-product-cannot-be-added-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-efb0f-ate-product-cannot-be-added-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-efb0f-ate-product-cannot-be-added-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+<testcase name="SauceDemo - Add to Cart › TC06 - Verify cart persistence during navigation" classname="SauceDemo/addToCart.spec.ts" time="1.153">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-28f3a-rsistence-during-navigation-chromium/test-finished-1.png]]
+
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-28f3a-rsistence-during-navigation-chromium/video.webm]]
+
+[[ATTACHMENT|../test-results/SauceDemo-addToCart-SauceD-28f3a-rsistence-during-navigation-chromium/trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

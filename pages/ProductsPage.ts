@@ -44,8 +44,16 @@ export class ProductsPage {
 
   // Open product details
   async openProduct(productName: string) {
-    await this.productNames.getByText(productName, { exact: true }).click();
-  }
+    await this.productNames
+    .getByText(productName, { exact: true })
+    .click();
+
+  await expect(this.page).toHaveURL(/inventory-item.html/);
+
+  await expect(
+    this.page.locator('.inventory_details_name')
+  ).toHaveText(productName);
+ }
 
   // Navigate back to products
   async backToProducts() {
