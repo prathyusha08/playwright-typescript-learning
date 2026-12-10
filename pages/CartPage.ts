@@ -1,6 +1,7 @@
 import { Page, Locator, expect } from '@playwright/test';
 
 export class CartPage {
+
   readonly page: Page;
   readonly cartIcon: Locator;
   readonly cartBadge: Locator;
@@ -14,7 +15,11 @@ export class CartPage {
     this.cartItems = page.locator('.cart_item');
   }
 
-  // Add a product from inventory page
+  // ==========================================
+  // MODULE 3: ADD TO CART
+  // ==========================================
+
+  // Add product from inventory page
   async addProduct(productName: string) {
     const product = this.page.locator('.inventory_item')
       .filter({
@@ -28,7 +33,7 @@ export class CartPage {
     }).click();
   }
 
-  // Add product from details page
+  // Add product from product details page
   async addProductFromDetails() {
     await expect(this.page).toHaveURL(/inventory-item.html/);
 
@@ -89,7 +94,9 @@ export class CartPage {
     await expect(this.page).toHaveURL(/inventory.html/);
   }
 
+  // ==========================================
   // MODULE 4: REMOVE FROM CART
+  // ==========================================
 
   // Remove product from inventory page
   async removeProductFromInventory(productName: string) {
@@ -141,4 +148,45 @@ export class CartPage {
       })
     ).toBeVisible();
   }
+
+  // ==========================================
+  // MODULE 5: CART & NAVIGATION
+  // ==========================================
+
+  // Verify empty cart page
+  async verifyEmptyCart() {
+    await expect(this.page).toHaveURL(/cart.html/);
+
+    await expect(this.cartItems).toHaveCount(0);
+
+    await this.verifyCartCount(0);
+  }
+
+  // Navigate from cart to checkout
+  async proceedToCheckout() {
+    await this.page.locator('#checkout').click();
+
+    await expect(this.page)
+      .toHaveURL(/checkout-step-one.html/);
+  }
+
+  // Verify checkout information page
+  async verifyCheckoutPage() {
+    await expect(
+      this.page.locator('.title')
+    ).toHaveText('Checkout: Your Information');
+
+    await expect(
+      this.page.locator('#first-name')
+    ).toBeVisible();
+
+    await expect(
+      this.page.locator('#last-name')
+    ).toBeVisible();
+
+    await expect(
+      this.page.locator('#postal-code')
+    ).toBeVisible();
+  }
+
 }
